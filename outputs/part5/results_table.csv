@@ -1,6 +1,6 @@
 model,precision,recall,f1,roc_auc,pr_auc,recall@top10%
 Baseline (always guess 17.9%),0.0,0.0,0.0,0.5,0.179,0.097
 Baseline (genre rate),0.0,0.0,0.0,0.666,0.307,0.213
-Logistic regression,0.661,0.219,0.329,0.766,0.469,0.325
+Logistic regression,0.36,0.682,0.471,0.772,0.474,0.333
 Decision tree,0.409,0.647,0.501,0.78,0.512,0.339
 Random forest,0.435,0.653,0.522,0.806,0.558,0.362
