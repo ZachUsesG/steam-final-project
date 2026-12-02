@@ -23,7 +23,7 @@ steam_final_project/
 │   ├── part1_data_cleaning.ipynb          # Bryce: cleaning, target, EDA, train/test split
 │   ├── part2_baseline_logreg.ipynb        # Hanna: naive baseline + logistic regression
 │   ├── part3_tree_forest.ipynb            # Iris: decision tree + random forest
-│   ├── part4_feature_experiment.ipynb     # Nomin: basic vs. genre/gameplay features
+│   ├── part4_feature_experiment.ipynb     # Nomin: basic vs. genre/gameplay features, gradient boosting
 │   └── part5_evaluation_insights.ipynb    # Zach: model comparison, importance, opportunities
 ├── data/
 │   ├── steam_cleaned.csv                  # from Part 1
@@ -51,7 +51,10 @@ steam_final_project/
 | Baseline: genre success rate | 0.67 | 0.31 |
 | Logistic regression | 0.77 | 0.47 |
 | Decision tree | 0.78 | 0.51 |
+| Gradient boosting | 0.80 | 0.55 |
 | Random forest | **0.81** | **0.56** |
+
+All models use `class_weight="balanced"`. Gradient boosting (Part 4) uses 19 features (no platform flags); the others use all 22.
 
 ## Limitations
 Ownership is an estimated range, not sales or profit; price is the current listed price, not launch price; this is a single March 2025 snapshot with a random (not time-based) split.
